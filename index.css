@@ -1,0 +1,59 @@
+html, body{
+    margin:0;
+    height: 100%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 10pt;
+    background:rgb(140, 82, 82);
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel{
+    height: 350px;
+    width: 300px;
+    background: pink;
+    box-shadow: 0 10px 20px;
+    border-radius: 10px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    
+}
+section .panel .caption{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+section .panel input{
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+section .panel .operators{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel .operators button{
+    width: 40px;
+    height: 30px;
+    background: darkgrey;
+    color: black;
+    cursor: pointer;
+}
+section .panel .operators button:hover{
+    background-color: darkcyan;
+}
+section .panel .result{
+    text-align: center;
+    font-size: 14pt;
+    font-weight: bold;
+    margin-top: 30px;
+}

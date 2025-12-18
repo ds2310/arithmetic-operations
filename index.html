@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthimetic operations</title>
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+    
+<section>
+    <div class="panel">
+        <h1>Arthimetic operations</h1>
+        <label class="caption">Enter Number 1</label>
+        <input type="Number" id="N1">
+        <label class="caption">Enter Number 2</label>
+        <input type="Number" id="N2">
+        <div class="operators">
+            <button onclick="calculate(1)">+</button> <!--Addition-->
+            <button onclick="calculate(2)">-</button> <!--Sub-->
+            <button onclick="calculate(3)">*</button> <!--mult-->
+            <button onclick="calculate(4)">/</button> <!--div-->
+            <button onclick="calculate(5)">%</button> <!--mod-->
+            <button onclick="calculate(6)">**</button> <!--exponential(power)-->
+        </div>
+        <label class="result" id="result">Result = </label>
+    </div>
+</section>
+    
+</body>
+
+<script>
+    function calculate(option){
+        if(isNaN(parseFloat(N1.value))){
+            result.innerHTML = "Enter the value of N1";
+            return;
+        }
+        if(isNaN(parseFloat(N2.value))){
+            result.innerHTML = "Enter the value of N2";
+            return;
+        }
+        let res;
+        switch(option){
+            case 1:
+                 res =parseFloat(N1.value) + parseFloat(N2.value);
+                break;
+            case 2:
+                 res = parseFloat(N1.value) - parseFloat(N2.value);
+                 result.innerHTML = "Result =" + res;
+                 break;
+            case 3:
+                res = parseFloat(N1.value) * parseFloat(N2.value);
+                break;
+            case 4:
+                res = parseFloat(N1.value) / parseFloat(N2.value);
+                break;
+            case 5:
+                res = parseFloat(N1.value) % parseFloat(N2.value);
+                break;
+            case 6:
+                res = parseFloat(N1.value) ** parseFloat(N2.value);
+                break;
+   
+        }
+         result.innerHTML = "Result =" + res;
+    }
+</script>
+</html>
